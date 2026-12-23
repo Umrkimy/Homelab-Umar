@@ -23,7 +23,6 @@ hi, this is my homelab. it's an old asus laptop with a broken hinge that i turne
 | dashdot | cpu / ram / network graphs |
 | syncthing | keeps a copy of my pc files on the server |
 | linkding | bookmarks |
-| actual | budgeting |
 | upsnap | wakes up my pc from my phone |
 | dockge | manages all the compose stacks |
 
